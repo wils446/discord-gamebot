@@ -13,6 +13,6 @@ export class PingCommand implements IPrefixCommand {
     message: Message<boolean>,
     args: string[],
   ): Promise<string | void> {
-    return 'ping🏓';
+    return 'pong';
   }
 }
